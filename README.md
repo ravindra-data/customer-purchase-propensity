@@ -1,4 +1,4 @@
-# 🛒 Customer Purchase Propensity
+﻿# 🛒 Customer Purchase Propensity
 
 ![Python](https://img.shields.io/badge/Python-3.13_or_lower-blue)
 ![Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange)
@@ -68,7 +68,7 @@ See [Summary_Report.md](Summary_Report.md) for details.
 
 ## 🚀 Getting Started
 ```bash
-git clone https://github.com/YOUR_USERNAME/customer-purchase-propensity.git
+git clone https://github.com/ravindra-data/customer-purchase-propensity.git
 cd customer-purchase-propensity
 pip install pandas numpy requests matplotlib seaborn scikit-learn fg-data-profiling jupyter
 jupyter notebook Customer_Purchase_Propensity.ipynb
