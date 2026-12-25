@@ -1,0 +1,101 @@
+customer_id,gender,age,city,signup_date,income,customer_code,education,satisfaction,last_purchase_date
+1,Male,58,Ahmedabad,2025-12-09,52000.0,CUST001,Graduate,High,2026-11-24
+2,Male,33,Surat,2025-12-04,27600.0,CUST002,Post Graduate,Medium,
+3,Male,52,Pune,2025-07-02,58900.0,CUST003,Post Graduate,Medium,2026-10-14
+4,Male,19,Surat,2025-04-17,53300.0,CUST004,High School,Medium,2026-10-09
+5,Male,56,Pune,2025-04-23,28000.0,CUST005,Graduate,High,2026-02-08
+6,Female,59,Surat,2025-08-19,33200.0,CUST006,Post Graduate,Medium,2026-11-15
+7,Male,35,Jaipur,2025-03-23,42200.0,CUST007,High School,Medium,2026-04-15
+8,Female,45,Rajkot,2025-03-07,38900.0,CUST008,Post Graduate,Medium,2026-11-07
+9,Male,39,Ahmedabad,2025-07-04,41200.0,CUST009,Post Graduate,Medium,2026-11-21
+10,Female,40,Pune,2025-05-26,31400.0,CUST010,Graduate,Medium,
+11,Female,20,Pune,2025-02-13,52200.0,CUST011,Graduate,High,2026-10-27
+12,Female,23,Jaipur,2025-11-20,50800.0,CUST012,High School,High,2026-08-19
+13,Male,41,Delhi,2025-02-02,43000.0,CUST013,High School,Low,2026-11-09
+14,Male,60,,2025-05-03,70200.0,CUST014,Graduate,High,2026-11-16
+15,Male,32,Mumbai,2025-05-15,47200.0,CUST015,Graduate,Low,2026-01-23
+16,Female,58,Surat,2025-06-12,36700.0,CUST016,Graduate,High,2026-10-23
+17,Male,,Delhi,2025-05-23,47200.0,CUST017,PhD,High,2026-11-14
+18,,59,Pune,2025-11-06,36100.0,CUST018,Post Graduate,Low,2026-06-18
+19,Male,52,Surat,2025-08-13,61700.0,CUST019,Graduate,Medium,2026-10-21
+20,Male,35,Delhi,2025-06-27,39500.0,CUST020,PhD,High,2026-09-16
+21,Male,21,Jaipur,2025-01-26,33400.0,CUST021,High School,Low,2026-04-26
+22,Female,38,Rajkot,2025-02-07,32600.0,CUST022,High School,Medium,
+23,Female,54,Surat,2025-11-16,71000.0,CUST023,Graduate,High,2026-01-12
+24,Female,43,Surat,2025-05-05,,CUST024,High School,Medium,2026-09-18
+25,Female,33,Delhi,2025-10-14,,CUST025,High School,High,
+26,Female,55,Rajkot,2025-04-05,41400.0,CUST026,Graduate,Low,2026-02-06
+27,Female,50,Ahmedabad,2025-01-28,53800.0,CUST027,Graduate,Low,2026-07-03
+28,Male,25,Delhi,2025-03-26,,CUST028,Post Graduate,Medium,2026-10-01
+29,Male,45,Mumbai,2025-07-20,50000.0,CUST029,Graduate,Low,2026-11-19
+30,Female,47,,2025-01-22,51000.0,CUST030,Graduate,Medium,2026-10-20
+31,Female,25,Jaipur,2025-11-11,94300.0,CUST031,Graduate,High,2026-05-06
+32,Female,25,Mumbai,2025-03-15,31800.0,CUST032,High School,Medium,
+33,Female,18,Pune,2025-03-17,28400.0,CUST033,High School,Medium,
+34,Male,,Jaipur,2025-11-10,31200.0,CUST034,High School,Medium,2026-05-18
+35,Male,58,Surat,2025-06-25,57900.0,CUST035,Graduate,High,2026-07-04
+36,Male,28,Pune,2025-06-16,60700.0,CUST036,High School,Medium,2026-09-03
+37,Male,19,Rajkot,2025-05-08,33800.0,CUST037,Graduate,High,2026-11-12
+38,Male,21,Pune,2025-02-03,25800.0,CUST038,High School,Medium,2026-01-19
+39,Male,49,Jaipur,2025-09-25,34400.0,CUST039,Post Graduate,Medium,2026-07-22
+40,Male,26,Delhi,2025-08-18,49000.0,CUST040,High School,High,2026-08-15
+41,Female,28,Pune,2025-10-14,,CUST041,High School,High,2026-04-14
+42,Male,31,,2025-05-13,48300.0,CUST042,Post Graduate,Medium,2026-10-23
+43,Female,60,Mumbai,2025-09-15,39300.0,CUST043,Graduate,Medium,2026-11-25
+44,Male,25,Surat,2025-02-11,40900.0,CUST044,Post Graduate,High,2026-02-14
+45,Male,19,Pune,2025-04-01,,CUST045,Graduate,Medium,2026-10-23
+46,,22,Surat,2025-02-02,39800.0,CUST046,Graduate,High,2026-07-27
+47,Male,39,Pune,2025-04-09,57700.0,CUST047,High School,Low,2026-11-12
+48,Female,60,Surat,2025-09-05,51200.0,CUST048,Graduate,Medium,2026-10-01
+49,Female,54,Surat,2025-08-26,58000.0,CUST049,Graduate,Medium,2026-11-28
+50,Male,44,Ahmedabad,2025-02-22,44000.0,CUST050,Post Graduate,High,2026-07-14
+51,Female,,Rajkot,2025-07-14,45800.0,CUST051,Graduate,Medium,2026-06-28
+52,Male,47,Delhi,2025-11-21,54900.0,CUST052,Graduate,High,2026-11-14
+53,Male,24,Mumbai,2025-12-11,21500.0,CUST053,High School,Medium,
+54,,24,Surat,2025-04-18,32500.0,CUST054,Graduate,High,2026-07-16
+55,Male,46,Mumbai,2025-03-09,37300.0,CUST055,Graduate,Medium,2026-10-14
+56,,47,Jaipur,2025-02-15,35700.0,CUST056,High School,High,2026-10-17
+57,Male,53,Ahmedabad,2025-11-18,41800.0,CUST057,Post Graduate,Medium,2026-11-10
+58,Male,18,Jaipur,2025-04-06,68200.0,CUST058,Graduate,Medium,2026-02-17
+59,Female,44,,2025-04-28,32500.0,CUST059,PhD,Low,2026-11-20
+60,Male,43,Surat,2025-07-01,61100.0,CUST060,Graduate,Low,2026-09-17
+61,Female,42,Jaipur,2025-08-10,25400.0,CUST061,Graduate,Low,2026-06-22
+62,Female,45,,2025-04-10,38600.0,CUST062,Graduate,High,2026-09-28
+63,Male,31,Pune,2025-12-18,41600.0,CUST063,Graduate,High,2026-07-20
+64,Female,21,,2025-01-19,46200.0,CUST064,High School,Low,2026-10-11
+65,Male,48,Ahmedabad,2025-09-03,56800.0,CUST065,Graduate,Medium,2026-08-02
+66,Male,29,Pune,2025-02-22,52900.0,CUST066,High School,Medium,2026-10-10
+67,Female,33,Ahmedabad,2025-10-08,34900.0,CUST067,Graduate,Medium,2026-07-27
+68,Male,,Pune,2025-02-14,35000.0,CUST068,High School,Medium,2026-06-10
+69,Female,60,Rajkot,2025-04-22,,CUST069,PhD,Medium,2026-11-21
+70,Male,38,Rajkot,2025-07-05,,CUST070,High School,High,2026-06-25
+71,Female,60,Mumbai,2025-06-25,33700.0,CUST071,Graduate,Medium,2026-11-24
+72,Male,22,Mumbai,2025-10-19,23500.0,CUST072,Graduate,Medium,2026-10-24
+73,Male,24,Pune,2025-04-17,,CUST073,Post Graduate,Medium,2026-04-19
+74,Male,34,Rajkot,2025-02-08,,CUST074,Graduate,Low,2026-07-08
+75,Female,41,Surat,2025-08-27,44200.0,CUST075,High School,Low,2026-10-17
+76,Female,52,Pune,2025-11-17,57600.0,CUST076,Post Graduate,Medium,2026-11-17
+77,Female,18,Delhi,2025-02-05,,CUST077,Post Graduate,High,2026-10-19
+78,Male,34,Ahmedabad,2025-12-18,42400.0,CUST078,Post Graduate,High,2026-06-15
+79,Female,27,Rajkot,2025-10-07,48800.0,CUST079,Graduate,High,
+80,Male,39,Delhi,2025-11-28,37200.0,CUST080,High School,Low,2026-02-21
+81,Female,34,Rajkot,2025-01-03,47600.0,CUST081,High School,High,2026-02-18
+82,Female,58,Jaipur,2025-05-02,38800.0,CUST082,Post Graduate,High,2026-11-22
+83,Female,18,Jaipur,2025-03-21,30200.0,CUST083,Graduate,High,
+84,Male,34,Delhi,2025-08-18,34800.0,CUST084,High School,Medium,2026-08-08
+85,Female,,Pune,2025-01-04,27800.0,CUST085,Post Graduate,High,
+86,,22,Pune,2025-01-27,44500.0,CUST086,Graduate,Low,2026-02-24
+87,Male,41,Mumbai,2025-03-02,35800.0,CUST087,Graduate,Low,2026-10-18
+88,Female,37,Jaipur,2025-01-12,41000.0,CUST088,Graduate,Low,2026-02-20
+89,Male,31,Delhi,2025-02-12,47100.0,CUST089,Graduate,Medium,2026-09-20
+90,Female,53,Pune,2025-12-05,,CUST090,High School,Low,2026-09-08
+91,Male,33,Jaipur,2025-03-14,51400.0,CUST091,High School,Low,2026-11-08
+92,Male,19,Delhi,2025-06-26,34000.0,CUST092,Post Graduate,Medium,2026-08-20
+93,Male,44,Rajkot,2025-03-26,37300.0,CUST093,Graduate,Low,2026-11-08
+94,Female,24,Jaipur,2025-01-28,35800.0,CUST094,Graduate,Medium,
+95,Male,48,Surat,2025-08-12,,CUST095,Graduate,Low,2026-02-08
+96,Male,37,Surat,2025-01-22,25500.0,CUST096,Post Graduate,Medium,
+97,Female,30,Rajkot,2025-05-28,24300.0,CUST097,High School,Low,
+98,Female,22,Rajkot,2025-11-17,24700.0,CUST098,Graduate,Medium,2026-09-25
+99,Female,43,Ahmedabad,2025-02-09,49200.0,CUST099,High School,High,
+100,Female,29,Ahmedabad,2025-02-20,27600.0,CUST100,High School,Medium,2026-10-10

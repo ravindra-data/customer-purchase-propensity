@@ -1,0 +1,18 @@
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environment and secrets
+venv/
+.venv/
+.env
+
+# Duplicate report created by the notebook (name with a space)
+EDA Report.html
+
+# Zip, images and system files
+*.zip
+*.jpeg
+.DS_Store
+Thumbs.db
